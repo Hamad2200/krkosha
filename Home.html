@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>KRKOSHA – More than just Beads</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+
+    :root {
+
+      --bg: #c49a6c;   /* beige background */
+
+      --card: #4b3217; /* dark brown card */
+
+      --text-main: #1f1309;
+
+      --text-light: #f9f4ec;
+
+      --accent: #f3e1c3;
+
+      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+
+                   Roboto, Helvetica, Arial, sans-serif;
+
+    }
+
+    * {
+
+      box-sizing: border-box;
+
+      margin: 0;
+
+      padding: 0;
+
+    }
+
+    body {
+
+      font-family: var(--font-main);
+
+      background: var(--bg);
+
+      color: var(--text-main);
+
+      line-height: 1.6;
+
+    }
+
+    .page {
+
+      max-width: 1000px;
+
+      margin: 0 auto;
+
+      padding: 24px 16px 40px;
+
+    }
+
+    header {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 24px;
+
+      align-items: center;
+
+      margin-bottom: 32px;
+
+    }
+
+    .logo-block {
+
+      flex: 1 1 260px;
+
+      background: var(--card);
+
+      color: var(--text-light);
+
+      padding: 32px 24px;
+
+      border-radius: 12px;
+
+      text-align: center;
+
+    }
+
+    .logo-block h1 {
+
+      font-size: 2.4rem;
+
+      letter-spacing: 0.12em;
+
+      margin-bottom: 8px;
+
+    }
+
+    .logo-block p {
+
+      font-size: 0.95rem;
+
+      opacity: 0.9;
+
+    }
+
+    .intro {
+
+      flex: 1 1 260px;
+
+    }
+
+    .intro h2 {
+
+      font-size: 1.8rem;
+
+      margin-bottom: 8px;
+
+    }
+
+    .intro p {
+
+      margin-bottom: 4px;
+
+      font-size: 0.98rem;
+
+    }
+
+    .tagline {
+
+      margin: 8px 0 0;
+
+      font-weight: 600;
+
+      font-size: 1.1rem;
+
+    }
+
+    main {
+
+      display: grid;
+
+      grid-template-columns: minmax(0, 1fr);
+
+      gap: 20px;
+
+    }
+
+    @media (min-width: 720px) {
+
+      main {
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+      }
+
+    }
+
+    section {
+
+      background: var(--card);
+
+      color: var(--text-light);
+
+      border-radius: 12px;
+
+      padding: 20px 18px;
+
+      position: relative;
+
+      overflow: hidden;
+
+    }
+
+    section::before {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 0;
+
+      border-radius: inherit;
+
+      border: 1px solid rgba(0, 0, 0, 0.15);
+
+      pointer-events: none;
+
+    }
+
+    section h3 {
+
+      font-size: 1.15rem;
+
+      margin-bottom: 8px;
+
+      color: var(--accent);
+
+    }
+
+    section p {
+
+      font-size: 0.98rem;
+
+    }
+
+    footer {
+
+      margin-top: 28px;
+
+      font-size: 0.85rem;
+
+      text-align: center;
+
+      opacity: 0.85;
+
+    }
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<div class="intro">
+<h2>KRKOSHA</h2>
+<p><strong>Done by:</strong></p>
+<p>Hamad AL-abbad</p>
+<p>Abdulla Alhamad</p>
+<p>Abdulrahman Alsarhan</p>
+<p><em>Isa Almalee</em></p>
+<p>Jabor Nasser Al Khalifa</p>
+<p class="tagline">More than just Beads</p>
+</div>
+<div class="logo-block">
+<h1>KRKOSHA</h1>
+<p>High-quality prayer beads for faith, focus, and comfort.</p>
+<!-- You can replace this whole block with your logo image if you have one:
+<img src="krkosha-logo.png" alt="KRKOSHA Logo" />
+
+        -->
+</div>
+</header>
+<main>
+<section id="what-we-do">
+<h3>What Does Your Business Do?</h3>
+<p>
+
+          We craft high-quality Islamic prayer beads (Misbah/Tasbih) using real
+
+          stones, fine woods, and durable materials. Each set is designed to
+
+          last while reflecting beauty, tradition, and faith, helping you
+
+          enhance your dhikr and deepen your spiritual connection to Allah.
+</p>
+</section>
+<section id="problem-benefit">
+<h3>What Problem Does It Solve, or What Benefit Does It Provide?</h3>
+<p>
+
+          We fix the problem of finding good, real prayer beads. Many beads are
+
+          cheap and break easily. We give people a beautiful, strong tool that
+
+          helps them focus and pray better. It is a special item that brings
+
+          comfort.
+</p>
+</section>
+<section id="target-audience">
+<h3>Who Is Your Target Audience?</h3>
+<p>
+
+          Our customers include people seeking meaningful, high-quality
+
+          religious gifts. We serve Muslim clients looking for beautiful Misbah
+
+          (Tasbih) for prayer or as a thoughtful gift, as well as anyone who
+
+          values a lasting, well-crafted item for a religious occasion or
+
+          special event.
+</p>
+</section>
+<section id="bahrain">
+<h3>How Is It Needed in Your Country (Bahrain)?</h3>
+<p>
+
+          Bahrain is home to many religious communities, making our store an
+
+          important local destination. We provide high-quality Misbah (Tasbih)
+
+          and other meaningful items of faith, offering customers durable,
+
+          well-crafted pieces that support their spiritual practice and
+
+          devotion.
+</p>
+</section>
+<section id="usp">
+<h3>Unique Selling Point (USP)</h3>
+<p>
+
+          Our business is defined by Quality and Trust. We are the only trusted,
+
+          local source for both premium Catholic Rosaries and luxury Misbah. We
+
+          eliminate the risk of online ordering, letting customers see and feel
+
+          the authentic, lasting craftsmanship right here in Bahrain.
+</p>
+</section>
+</main>
+<footer>
+&copy; KRKOSHA &mdash; More than just Beads.
+</footer>
+</div>
+</body>
+</html>
+ 
